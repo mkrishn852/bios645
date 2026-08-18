@@ -1,0 +1,96 @@
+                                    Distribution of Variables Age and Steroid Level
+
+ Variable        N     Minimum      Median     Maximum           Mean     Std Dev    Skewness    Kurtosis
+ --------------------------------------------------------------------------------------------------------
+ age            30       8.000      27.000      44.000         26.867      10.811      -0.127      -1.153
+ steroid        30      15.400      23.100      29.200         22.577       4.230      -0.122      -1.186
+ --------------------------------------------------------------------------------------------------------
+
+                                     Regressing Steroid Level in Bloodstream on Age
+
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: steroid                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       400.96990    400.96990     95.24    <.0001
+Error                  28       117.88377      4.21013                    
+Corrected Total        29       518.85367                                 
+
+Root MSE           2.05186    R-Square            0.7728
+Dependent Mean      22.57667    Adj R-Sq            0.7647
+Coeff Var          9.08842
+
+                                              Parameter Estimates                                              
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+---------  --------  --------  --------------  --------  --------  ---------------------  ---------------------
+Intercept         1  31.81735         1.01829     31.25    <.0001               29.73147               33.90323
+age               1  -0.34395         0.03524     -9.76    <.0001               -0.41614               -0.27175
+
+                             Regressing Steroid Level in Bloodstream squared on Age squared
+
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: steroid2                                              
+
+Source                 DF  Sum of Squares   Mean Square   F Value    Pr > F
+---------------  --------  --------------  ------------  --------  --------
+Model                   1    849513.37196  849513.37196    123.24    <.0001
+Error                  28    193015.02871    6893.39388                    
+Corrected Total        29   1042528.40067                                  
+
+Root MSE          83.02646    R-Square            0.8149
+Dependent Mean     527.00100    Adj R-Sq            0.8082
+Coeff Var         15.75452
+
+                                              Parameter Estimates                                               
+
+Variable         DF   Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+---------  --------  ---------  --------------  --------  --------  ---------------------  ---------------------
+Intercept         1  774.84103        26.98540     28.71    <.0001              719.56395              830.11811
+age2              1   -0.29689         0.02674    -11.10    <.0001               -0.35167               -0.24210
+
+                                 Regressing Steroid Level in Bloodstream squared on Age
+
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: steroid2                                              
+
+Source                 DF  Sum of Squares   Mean Square   F Value    Pr > F
+---------------  --------  --------------  ------------  --------  --------
+Model                   1    775820.12476  775820.12476     81.45    <.0001
+Error                  28    266708.27591    9525.29557                    
+Corrected Total        29   1042528.40067                                  
+
+Root MSE          97.59762    R-Square            0.7442
+Dependent Mean     527.00100    Adj R-Sq            0.7350
+Coeff Var         18.51944
+
+                                              Parameter Estimates                                               
+
+Variable         DF   Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+---------  --------  ---------  --------------  --------  --------  ---------------------  ---------------------
+Intercept         1  933.47112        48.43561     19.27    <.0001              834.25527             1032.68697
+age               1  -15.12916         1.67638     -9.02    <.0001              -18.56308              -11.69524
+
+                                 Regressing Steroid Level in Bloodstream on Age squared
+
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: steroid                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       443.12486    443.12486    163.84    <.0001
+Error                  28        75.72881      2.70460                    
+Corrected Total        29       518.85367                                 
+
+Root MSE           1.64457    R-Square            0.8540
+Dependent Mean      22.57667    Adj R-Sq            0.8488
+Coeff Var          7.28437
+
+                                              Parameter Estimates                                              
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+---------  --------  --------  --------------  --------  --------  ---------------------  ---------------------
+Intercept         1  28.23710         0.53452     52.83    <.0001               27.14218               29.33201
+age2              1  -0.00678         0.00053    -12.80    <.0001               -0.00787               -0.00570
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_smoke_cancer_transform",
+  "source_file": "HW3_Krishnamoorthy.sas",
+  "source_blob_sha": "8ac711f54c0a7a38d61091661725690e09c9999d",
+  "source_commit": "fba1c96723cef2b87236afb98667a160dd149d91",
+  "notes": "HW3: state-level cigarette-sales-vs-cancer-mortality regression, including a log() transform and a reciprocal transform re-fit. Original reads the data via LIBNAME + INFILE from a hardcoded student home path (data file not committed); replaced with a 20-row inline DATALINES block (state, cig sales per capita, bladder/lung/kidney/leukemia deaths per 100k) matching the original 6-column INPUT/LABEL layout, LIBNAME b645 swapped for WORK. All PROC steps (SGPLOT scatter+reg for four outcome pairs, MEANS, REG with CLB, the log/reciprocal transform DATA step, and the two re-fit REGs) run unmodified."
+}

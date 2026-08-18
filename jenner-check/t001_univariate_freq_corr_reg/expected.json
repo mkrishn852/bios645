@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-18T13:10:00Z",
+  "_captured_run_id": "r_d19f6b2a534f450e8763ce3ae5c97e78",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA work.Chinese_age",
+    "NOTE: Wrote work.Chinese_age (20 rows, 10 columns).",
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: PROC FREQ",
+    "NOTE: PROC CORR data=work.Chinese_age",
+    "NOTE: PROC REG data=work.Chinese_age",
+    "NOTE: PROC MEANS"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

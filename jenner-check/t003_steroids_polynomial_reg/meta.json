@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_steroids_polynomial_reg",
+  "source_file": "HW4_Krishnamoorthy.sas",
+  "source_blob_sha": "315e2979dfe3f3f36780abfc18dc0ab78e4547b7",
+  "source_commit": "fba1c96723cef2b87236afb98667a160dd149d91",
+  "notes": "HW4: age-vs-steroid-level regression with a squared-term DATA step and three polynomial re-fits (steroid^2 on age^2, steroid^2 on age, steroid on age^2). Original reads the data via LIBNAME + INFILE from a hardcoded student home path (data file not committed); replaced with a 30-row inline DATALINES block (age, steroid) matching the original two-column INPUT layout, LIBNAME b645 swapped for WORK. All PROC steps (SGPLOT, MEANS, REG with residual-smooth plots and CLB, the squaring DATA step, and the three polynomial REGs) run unmodified."
+}

@@ -1,0 +1,39 @@
+NOTE: Option OBS changed to 100.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: DATA work.Chinese_age
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote work.Chinese_age (20 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Proc Univariate: Continuous Variable Distributions.
+NOTE: PROC UNIVARIATE
+NOTE: Option TITLE changed to Proc Freq: Categorical Variable Distributions.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_r_region.spec.json
+NOTE: ODS plot written: freq_r_edu.spec.json
+NOTE: ODS plot written: freq_r_health.spec.json
+NOTE: ODS plot written: freq_r_happy.spec.json
+NOTE: ODS plot written: freq_a_edu.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Continuous-Continuous Pair Relationship Model.
+NOTE: PROC CORR data=work.Chinese_age
+
+NOTE: PROC REG data=work.Chinese_age
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: PROC SGPLOT data=work.Chinese_age
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: Option TITLE changed to Continuous-Categorical Pair Relationship Model.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC SGPLOT data=work.Chinese_age
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: Option TITLE changed to Categorical-Categorical Pair Relationship Model.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

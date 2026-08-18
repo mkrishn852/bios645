@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T13:52:00Z",
+  "_captured_run_id": "r_beb3be2d6c494850877b52180b441892",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA work.quiz",
+    "NOTE: Wrote work.quiz (20 rows, 7 columns).",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC LOGISTIC data=work.quiz",
+    "NOTE: PROC LOGISTIC completed."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

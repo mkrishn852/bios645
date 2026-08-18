@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_univariate_freq_corr_reg",
+  "source_file": "HW1_Krishnamoorthy.sas",
+  "source_blob_sha": "3ef09497679899a4b3cade17080141c3b2c1f3f5",
+  "source_commit": "fba1c96723cef2b87236afb98667a160dd149d91",
+  "notes": "HW1: bivariate exploratory analysis on a Chinese health/family-life survey extract (region, age, education, income, self-reported health/happiness, height, partner's height/education/income). Original reads the data via LIBNAME + INFILE from a hardcoded student home path (data file not committed to the repo); replaced with a 20-row inline DATALINES block matching the same 10-column INPUT/LABEL layout, and LIBNAME b645 swapped for WORK. All PROC steps (UNIVARIATE histograms, FREQ tables/plots, CORR, REG with CLB, SGPLOT scatter/box, MEANS by class) run unmodified against the mock sample."
+}

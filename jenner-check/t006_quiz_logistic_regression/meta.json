@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_quiz_logistic_regression",
+  "source_file": "HW8_MKrishnamoorthy (1).sas",
+  "source_blob_sha": "ffcf30ce5df59f6d3033d37614c22f3bfbf0c9b0",
+  "source_commit": "fba1c96723cef2b87236afb98667a160dd149d91",
+  "notes": "HW8: three PROC LOGISTIC models predicting whether a student answered a given quiz question correctly from their score on the other questions, each with CLASS + PLOTS(ONLY)=EFFECT. Original data is per-student quiz performance -- individual-level institutional data -- and reads via LIBNAME + INFILE from a hardcoded student home path (data file not committed); replaced with a 20-row, fully fabricated inline DATALINES block matching the original seven-column layout (student id, three 0/1 correctness indicators, three total-correct-on-others scores). No real student records are used. All PROC steps (MEANS, then the three DESCENDING PLOTS(ONLY)=EFFECT LOGISTIC models) run unmodified; the fabricated x/y values were chosen with overlapping distributions across outcome classes after an initial draft with cleaner separation tripped PROC LOGISTIC's quasi-complete-separation warning on all three models (correct statistical behavior for that data, not a Jenner bug)."
+}

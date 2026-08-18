@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_pima_outlier_detection",
+  "source_file": "HW5_MKrishnamoorthy.sas",
+  "source_blob_sha": "bcf641b8657556fba1668a5bf9a10d0cb5af9e33",
+  "source_commit": "fba1c96723cef2b87236afb98667a160dd149d91",
+  "notes": "HW5: multiple-regression outlier workflow on a Pima-style glucose dataset (glucose, pregnancies, diastolic bp, skin-fold thickness, bmi, age) -- fits glucose on the other five variables, extracts residuals, PROC UNIVARIATE QQPLOT on the residuals, flags four residual outliers by row id, stacks a highlighted-outlier copy back onto the base dataset, then re-fits with a WHERE filter dropping large-residual rows. Original reads via LIBNAME + INFILE from a hardcoded student home path (data file not committed); replaced with a 24-row inline DATALINES block matching the original six-column layout, LIBNAME b645 swapped for WORK, and the four flagged _N_ ids rescaled from the original's several-hundred-row dataset down to this bundle's 24 rows (3/9/17/24). Three of the original's five exploratory scatterplots, one of two highlight scatterplots, and the RESIDUALS(SMOOTH) ODS panel option were trimmed so the bundle fits the hosted API's anonymous-tier execution budget -- confirmed by an HTTP 408 on the untrimmed version, not a Jenner engine bug; the full analysis structure (fit, residual extraction, QQPLOT, id-based flagging, stacking, highlighted replot, filtered re-fit) is unchanged. Pima is a public, de-identified research/teaching dataset; no real individual-level records are used."
+}
