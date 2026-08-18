@@ -1,0 +1,405 @@
+                                   Proc Univariate: Continuous Variable Distributions
+
+                                          Variable:  R_age  (Respondent's age)
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                       38.650000    Sum Observations          773.000000
+Std Deviation               8.086864    Variance                   65.397368
+Skewness                    0.384424    Kurtosis                   -0.684063
+Uncorrected SS          31119.000000    Corrected SS             1242.550000
+Coeff Variation            20.923322    Std Error Mean              1.808278
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      38.650000  Std Deviation   8.086864
+Median    38.000000  Variance       65.397368
+Mode              .  Range          28.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      27.000000
+1%          27.000000
+5%          27.500000
+10%         28.500000
+25% Q1      32.000000
+50% Median  38.000000
+75% Q3      44.500000
+90%         50.000000
+95%         53.500000
+99%         55.000000
+100% Max    55.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+27.000000         9  45.000000         5
+28.000000        17  47.000000        20
+29.000000         2  48.000000        10
+30.000000        15  52.000000         6
+31.000000         7  55.000000        16
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  21.37393    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+
+                                   Variable:  R_income  (Respondent's monthly income)
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                     3282.500000    Sum Observations        65650.000000
+Std Deviation            1151.803506    Variance              1326651.315789
+Skewness                    0.270855    Kurtosis                   -1.524783
+Uncorrected SS        240702500.000000    Corrected SS          25206375.000000
+Coeff Variation            35.089216    Std Error Mean            257.551094
+
+             Basic Statistical Measures             
+
+Location               Variability                  
+--------  -----------  -------------  --------------
+Mean      3282.500000  Std Deviation     1151.803506
+Median    2950.000000  Variance       1326651.315789
+Mode                .  Range             3400.000000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min      1800.000000
+1%          1800.000000
+5%          1850.000000
+10%         1950.000000
+25% Q1      2150.000000
+50% Median  2950.000000
+75% Q3      4400.000000
+90%         4800.000000
+95%         5050.000000
+99%         5200.000000
+100% Max    5200.000000
+
+            Extreme Observations            
+
+       Lowest                 Highest
+      Value       Obs        Value       Obs
+-----------  --------  -----------  --------
+1800.000000        16  4500.000000        17
+1900.000000         6  4600.000000        11
+2000.000000        10  4700.000000         7
+2050.000000        20  4900.000000        12
+2100.000000        14  5200.000000         3
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  12.74504    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+
+                                       Variable:  R_height  (Respondent's height)
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                      159.450000    Sum Observations         3189.000000
+Std Deviation               3.186732    Variance                   10.155263
+Skewness                   -0.034885    Kurtosis                   -0.961126
+Uncorrected SS         508679.000000    Corrected SS              192.950000
+Coeff Variation             1.998578    Std Error Mean              0.712575
+
+          Basic Statistical Measures          
+
+Location              Variability             
+--------  ----------  -------------  ---------
+Mean      159.450000  Std Deviation   3.186732
+Median    159.500000  Variance       10.155263
+Mode      155.000000  Range          11.000000
+
+     NOTE: The mode displayed is the smallest of 8 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      154.000000
+1%          154.000000
+5%          154.500000
+10%         155.000000
+25% Q1      157.000000
+50% Median  159.500000
+75% Q3      162.000000
+90%         163.500000
+95%         164.500000
+99%         165.000000
+100% Max    165.000000
+
+           Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs       Value       Obs
+----------  --------  ----------  --------
+154.000000        14  162.000000        12
+155.000000         4  163.000000         7
+155.000000        16  163.000000        17
+156.000000        10  164.000000        11
+157.000000         6  165.000000         3
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  223.7659    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+
+                                    Variable:  A_height  (Height of woman's partner)
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                      172.900000    Sum Observations         3458.000000
+Std Deviation               3.654845    Variance                   13.357895
+Skewness                    0.024148    Kurtosis                   -1.083035
+Uncorrected SS         598142.000000    Corrected SS              253.800000
+Coeff Variation             2.113849    Std Error Mean              0.817248
+
+          Basic Statistical Measures          
+
+Location              Variability             
+--------  ----------  -------------  ---------
+Mean      172.900000  Std Deviation   3.654845
+Median    173.000000  Variance       13.357895
+Mode      168.000000  Range          12.000000
+
+     NOTE: The mode displayed is the smallest of 7 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      167.000000
+1%          167.000000
+5%          167.500000
+10%         168.000000
+25% Q1      169.500000
+50% Median  173.000000
+75% Q3      175.500000
+90%         178.000000
+95%         178.500000
+99%         179.000000
+100% Max    179.000000
+
+           Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs       Value       Obs
+----------  --------  ----------  --------
+167.000000        14  176.000000         8
+168.000000         4  177.000000         7
+168.000000        16  178.000000         3
+169.000000        10  178.000000        17
+169.000000        20  179.000000        11
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  211.5636    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+
+                                Variable:  A_income  (Monthly income of woman's partner)
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                     3517.500000    Sum Observations        70350.000000
+Std Deviation            1267.848883    Variance              1607440.789474
+Skewness                    0.069064    Kurtosis                   -1.663932
+Uncorrected SS        277997500.000000    Corrected SS          30541375.000000
+Coeff Variation            36.044034    Std Error Mean            283.499629
+
+             Basic Statistical Measures             
+
+Location               Variability                  
+--------  -----------  -------------  --------------
+Mean      3517.500000  Std Deviation     1267.848883
+Median    3150.000000  Variance       1607440.789474
+Mode      2100.000000  Range             3400.000000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min      1900.000000
+1%          1900.000000
+5%          1925.000000
+10%         1975.000000
+25% Q1      2100.000000
+50% Median  3150.000000
+75% Q3      4750.000000
+90%         5150.000000
+95%         5250.000000
+99%         5300.000000
+100% Max    5300.000000
+
+            Extreme Observations            
+
+       Lowest                 Highest
+      Value       Obs        Value       Obs
+-----------  --------  -----------  --------
+1900.000000        16  4800.000000         2
+1950.000000        14  5000.000000        17
+2000.000000        10  5100.000000         1
+2050.000000         6  5200.000000        11
+2100.000000         4  5300.000000         7
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  12.40742    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+                                     Proc Freq: Categorical Variable Distributions
+
+Respondent's region    Frequency    Percent
+--------------------------------------------
+Beijing                        2     10.00
+Fujian                         2     10.00
+Guangdong                      2     10.00
+Hebei                          2     10.00
+Henan                          2     10.00
+Hunan                          2     10.00
+Jiangsu                        2     10.00
+Shanghai                       2     10.00
+Sichuan                        2     10.00
+Zhejiang                       2     10.00
+
+Respondent's education level    Frequency    Percent
+-----------------------------------------------------
+College                                 8     40.00
+HighSchool                              6     30.00
+MiddleScho                              6     30.00
+
+Self-reported health status    Frequency    Percent
+----------------------------------------------------
+Fair                                   5     25.00
+Good                                   9     45.00
+Poor                                   3     15.00
+VeryGood                               3     15.00
+
+Self-reported happiness    Frequency    Percent
+------------------------------------------------
+Happy                              8     40.00
+Neutral                            5     25.00
+Unhappy                            3     15.00
+VeryHappy                          4     20.00
+
+Education level of woman's partner    Frequency    Percent
+-----------------------------------------------------------
+College                                       8     40.00
+HighSchool                                    6     30.00
+MiddleScho                                    6     30.00
+                                     Continuous-Continuous Pair Relationship Model
+
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+               R_age  R_height
+--------  --------  --------
+R_age      1.00000  -0.41837
+              .       0.0664
+R_height  -0.41837   1.00000
+            0.0664      .
+                                     Continuous-Continuous Pair Relationship Model
+                              Regression Model for Continuous Variable Pair using PROC REG
+
+                                                     Model: MODEL1                                                      
+                                    Dependent Variable: R_height Respondent's height                                    
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1        33.77210     33.77210      3.82    0.0664
+Error                  18       159.17790      8.84322                    
+Corrected Total        19       192.95000                                 
+
+Root MSE           2.97375    R-Square            0.1750
+Dependent Mean     159.45000    Adj R-Sq            0.1292
+Coeff Var          1.86501
+
+                                                       Parameter Estimates                                                        
+
+Variable   Label                   DF   Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+---------  ----------------  --------  ---------  --------------  --------  --------  ---------------------  ---------------------
+Intercept  Intercept                1  165.82194         3.32771     49.83    <.0001              158.83067              172.81321
+R_age      Respondent's age         1   -0.16486         0.08436     -1.95    0.0664               -0.34210                0.01238
+
+                                     Continuous-Continuous Pair Relationship Model
+                              Regression Model for Continuous Variable Pair using PROC REG
+
+                                     Continuous-Categorical Pair Relationship Model
+                    Bivariate Relationship for Continuous-Categorical Variable Pair using PROC MEANS
+
+                                       Analysis Variable : R_age Respondent's age
+
+        Self-reported health status              N        Minimum         Median        Maximum           Mean        Std Dev       Skewness       Kurtosis
+        ---------------------------------------------------------------------------------------------------------------------------------------------------
+        Fair                                     5         36.000         47.000         52.000         44.800          6.301         -0.532         -0.845
+        Good                                     9         27.000         35.000         45.000         36.111          6.716          0.035         -1.642
+        Poor                                     3         37.000         40.000         55.000         44.000          9.644          1.545              .
+        VeryGood                                 3         28.000         31.000         33.000         30.667          2.517         -0.586              .
+        ---------------------------------------------------------------------------------------------------------------------------------------------------
+
+                                     Continuous-Categorical Pair Relationship Model
+                    Bivariate Relationship for Continuous-Categorical Variable Pair using PROC MEANS
+
+                                    Categorical-Categorical Pair Relationship Model
+
+Table of Health by Respondent's education level
+
+Frequency
+Percent
+Row Pct
+
+Health   |   College |HighSchool |MiddleScho |      Total
+---------+-----------+-----------+-----------+-----------
+Fair     |         1 |         1 |         3 |          5
+         |      5.00 |      5.00 |     15.00 |      25.00
+         |     20.00 |     20.00 |     60.00 |     100.00
+---------+-----------+-----------+-----------+-----------
+Good     |         4 |         5 |         0 |          9
+         |     20.00 |     25.00 |      0.00 |      45.00
+         |     44.44 |     55.56 |      0.00 |     100.00
+---------+-----------+-----------+-----------+-----------
+Poor     |         0 |         0 |         3 |          3
+         |      0.00 |      0.00 |     15.00 |      15.00
+         |      0.00 |      0.00 |    100.00 |     100.00
+---------+-----------+-----------+-----------+-----------
+VeryGood |         3 |         0 |         0 |          3
+         |     15.00 |      0.00 |      0.00 |      15.00
+         |    100.00 |      0.00 |      0.00 |     100.00
+---------+-----------+-----------+-----------+-----------
+Total    |         8 |         6 |         6 |         20
+

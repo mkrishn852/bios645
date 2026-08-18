@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-18T13:32:00Z",
+  "_captured_run_id": "r_2b70ade583bc4fd9bf70cec72c4af0c6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA work.pima",
+    "NOTE: Wrote work.pima (24 rows, 6 columns).",
+    "NOTE: Output dataset pima_resids written.",
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: Wrote pima_resids2 (4 rows, 8 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 8 variables",
+    "NOTE: Wrote pima_resids4 (28 rows, 9 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

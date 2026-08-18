@@ -1,0 +1,133 @@
+                                       Distribution of Variables in Pima Dataset
+
+ Variable           N     Minimum      Median     Maximum           Mean     Std Dev    Skewness    Kurtosis
+ -----------------------------------------------------------------------------------------------------------
+ glucose           24      78.000     118.500     197.000        129.083      35.393       0.689      -0.506
+ pregnancies       24       0.000       3.500       8.000          3.708       2.678       0.326      -1.134
+ dia_bp            24      40.000      70.000     110.000         71.333      13.157       0.555       3.406
+ skin_fold         24       0.000      19.000      45.000         17.417      17.325       0.126      -1.822
+ bmi               24      23.200      30.650      43.100         31.267       4.890       0.544       0.485
+ age               24      21.000      30.500      63.000         33.167      11.351       1.216       0.794
+ -----------------------------------------------------------------------------------------------------------
+
+                                  Multiple Regression of Glucose Concentration Levels
+
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: glucose                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   5     18881.45331   3776.29066      6.84    0.0010
+Error                  18      9930.38003    551.68778                    
+Corrected Total        23     28811.83333                                 
+
+Root MSE          23.48803    R-Square            0.6553
+Dependent Mean     129.08333    Adj R-Sq            0.5596
+Coeff Var         18.19602
+
+                        Parameter Estimates                        
+
+Variable           DF  Estimate  Standard Error   t Value  Pr > |t|
+-----------  --------  --------  --------------  --------  --------
+Intercept           1   1.68999        43.34507      0.04    0.9693
+pregnancies         1   2.38052         2.31061      1.03    0.3165
+dia_bp              1   0.35728         0.43838      0.82    0.4257
+skin_fold           1   0.16324         0.37721      0.43    0.6703
+bmi                 1   0.74157         1.15884      0.64    0.5303
+age                 1   2.02162         0.54464      3.71    0.0016
+
+                                  Multiple Regression of Glucose Concentration Levels
+
+                                             Variable:  RESIDS  (Residual)
+
+                                                        Moments
+
+N                                 24    Sum Weights                       24
+Mean                        0.000000    Sum Observations            0.000001
+Std Deviation              20.778731    Variance                  431.755650
+Skewness                    0.854200    Kurtosis                    1.246065
+Uncorrected SS           9930.379959    Corrected SS             9930.379959
+Coeff Variation       49868953769.306000    Std Error Mean              4.241441
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean       0.000000  Std Deviation   20.778731
+Median    -3.364165  Variance       431.755650
+Mode              .  Range           87.210386
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      -29.780629
+1%          -29.780629
+5%          -29.469744
+10%         -27.054288
+25% Q1      -11.951071
+50% Median   -3.364165
+75% Q3        9.051084
+90%          28.430265
+95%          31.322112
+99%          57.429757
+100% Max     57.429757
+
+          Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs      Value       Obs
+----------  --------  ---------  --------
+-29.780629         2  16.630618         5
+-29.469744         7  21.782275        17
+-27.054288        15  28.430265         9
+-25.408007         1  31.322112        19
+-17.501637        12  57.429757         3
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t         0    Pr > |t|    1.0000
+                                    Sign           M        -1    Pr >= |M|   0.8388
+                                    Signed Rank    S       -14    Pr >= |S|   0.6980
+
+                                  Multiple Regression of Glucose Concentration Levels
+
+
+  Obs  glucose  pregnancies  dia_bp  skin_fold   bmi  age     resids  id
+-----  -------  -----------  ------  ---------  ----  ---  ---------  --
+    1      183            8      64          0  23.3   32  57.429757   3
+    2      197            2      70         45  30.5   53  28.430265   9
+    3      126            0      74          0    29   27  21.782275  17
+    4       97            1      66         15  23.2   21   7.242194  24
+
+                                  Multiple Regression of Glucose Concentration Levels
+
+                                  Multiple Regression of Glucose Concentration Levels
+
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: glucose                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   5     18881.45331   3776.29066      6.84    0.0010
+Error                  18      9930.38003    551.68778                    
+Corrected Total        23     28811.83333                                 
+
+Root MSE          23.48803    R-Square            0.6553
+Dependent Mean     129.08333    Adj R-Sq            0.5596
+Coeff Var         18.19602
+
+                                               Parameter Estimates                                               
+
+Variable           DF  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+-----------  --------  --------  --------------  --------  --------  ---------------------  ---------------------
+Intercept           1   1.68999        43.34507      0.04    0.9693              -89.37464               92.75461
+pregnancies         1   2.38052         2.31061      1.03    0.3165               -2.47389                7.23493
+dia_bp              1   0.35728         0.43838      0.82    0.4257               -0.56372                1.27828
+skin_fold           1   0.16324         0.37721      0.43    0.6703               -0.62926                0.95574
+bmi                 1   0.74157         1.15884      0.64    0.5303               -1.69307                3.17621
+age                 1   2.02162         0.54464      3.71    0.0016                0.87737                3.16586
+

@@ -1,0 +1,75 @@
+ Variable  Label                                                                  N     Minimum      Median     Maximum           Mean     Std Dev    Skewness    Kurtosis
+ -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ cig       Number of packs of cigarettes sold per capita                         20      16.110      22.350      27.420         22.306       3.730      -0.022      -1.265
+ blad      Number of deaths from bladder cancer per 100k in the population       20       2.620       3.225       4.190          3.328       0.506       0.279      -1.221
+ lung      Number of deaths from lung cancer per 100k in the population          20      13.190      19.250      22.900         18.646       2.730      -0.338      -1.024
+ kid       Number of deaths from kidney cancer per 100k in the population        20       1.390       2.235       2.860          2.176       0.451      -0.139      -1.230
+ leuk      Number of deaths from leukemia per 100k in the population             20       5.290       6.335       7.290          6.366       0.511      -0.087      -0.367
+ -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+                                  Regressing Lung Cancer Death Rate on Cigarette Sales
+
+                                                     Model: MODEL1                                                      
+                 Dependent Variable: lung Number of deaths from lung cancer per 100k in the population                  
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       104.51166    104.51166     50.69    <.0001
+Error                  18        37.10940      2.06163                    
+Corrected Total        19       141.62106                                 
+
+Root MSE           1.43584    R-Square            0.7380
+Dependent Mean      18.64650    Adj R-Sq            0.7234
+Coeff Var          7.70031
+
+                                                                     Parameter Estimates                                                                      
+
+Variable   Label                                                DF  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+---------  ---------------------------------------------  --------  --------  --------------  --------  --------  ---------------------  ---------------------
+Intercept  Intercept                                             1   4.62178         1.99577      2.32    0.0326                0.42882                8.81474
+cig        Number of packs of cigarettes sold per capita         1   0.62873         0.08831      7.12    <.0001                0.44321                0.81425
+
+                                Regressing Ln(Lung Cancer Death Rate) on Cigarette Sales
+
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: y_ln                                                
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.32490      0.32490     50.75    <.0001
+Error                  18         0.11524      0.00640                    
+Corrected Total        19         0.44014                                 
+
+Root MSE           0.08001    R-Square            0.7382
+Dependent Mean       2.91495    Adj R-Sq            0.7236
+Coeff Var          2.74493
+
+                                                                     Parameter Estimates                                                                      
+
+Variable   Label                                                DF  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+---------  ---------------------------------------------  --------  --------  --------------  --------  --------  ---------------------  ---------------------
+Intercept  Intercept                                             1   2.13298         0.11122     19.18    <.0001                1.89932                2.36664
+cig        Number of packs of cigarettes sold per capita         1   0.03506         0.00492      7.12    <.0001                0.02472                0.04539
+
+                                Regressing 1/(Lung Cancer Death Rate) on Cigarette Sales
+
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: y_rcp                                                
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.00104      0.00104     48.14    <.0001
+Error                  18         0.00039      0.00002                    
+Corrected Total        19         0.00142                                 
+
+Root MSE           0.00464    R-Square            0.7279
+Dependent Mean       0.05482    Adj R-Sq            0.7127
+Coeff Var          8.46229
+
+                                                                     Parameter Estimates                                                                      
+
+Variable   Label                                                DF  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+---------  ---------------------------------------------  --------  --------  --------------  --------  --------  ---------------------  ---------------------
+Intercept  Intercept                                             1   0.09898         0.00645     15.35    <.0001                0.08543                0.11253
+cig        Number of packs of cigarettes sold per capita         1  -0.00198         0.00029     -6.94    <.0001               -0.00258               -0.00138
+

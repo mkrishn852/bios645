@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_fertility_named_literals_glm",
+  "source_file": "HW6_MKrishnamoorthy.sas",
+  "source_blob_sha": "4a619024cc5c5f79c29bdfcdcac74204f69f2f25",
+  "source_commit": "fba1c96723cef2b87236afb98667a160dd149d91",
+  "notes": "HW6: Swiss-canton fertility regression exercising VALIDVARNAME=ANY with a RENAME into a name literal ('infant.mortality'n, a variable name containing a period), an interaction-term regression, and a PROC GLM with CLASS/LSMEANS/SLICE. Original reads via LIBNAME + INFILE from a hardcoded student home path (data file not committed); replaced with a 28-row inline DATALINES block matching the original seven-column layout, built as a balanced 2x2 design (low/high education x low/high catholic share, 7 municipalities per cell) so the GLM's two-way CLASS design has no empty cells at this sample size. LIBNAME b645 swapped for WORK. One deliberate adaptation: the GLM CLASS variables are education_grp/catholic_grp, a 2-level bucketing of the continuous education and catholic columns (needed because this small mock sample produced empty cells / an unreliable near-perfect fit when using the exact per-row values as CLASS levels, as the original script does at its much larger original scale); education and catholic remain continuous everywhere else, exactly as in the original. All other statements (scatterplots, both multiple regressions, the interaction term, GLM/LSMEANS/SLICE) are unmodified. Swiss cantonal fertility/socioeconomic data (1888) is a long-standing public teaching dataset; no individual-level data involved."
+}

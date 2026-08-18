@@ -1,0 +1,223 @@
+                                          Examine the data frequency and means
+
+ Variable        N           Mean        Std Dev        Minimum        Maximum
+ -----------------------------------------------------------------------------
+ student        20     10.5000000      5.9160798      1.0000000     20.0000000
+ q13_y          20      0.6000000      0.5026247      0.0000000      1.0000000
+ q13_x          20      5.3500000      2.4767338      2.0000000      9.0000000
+ q22_y          20      0.5500000      0.5104178      0.0000000      1.0000000
+ q22_x          20      5.7000000      2.2028689      2.0000000      9.0000000
+ q41_y          20      0.5000000      0.5129892      0.0000000      1.0000000
+ q41_x          20      4.2000000      2.5047324      1.0000000      9.0000000
+ -----------------------------------------------------------------------------
+
+Logistic Regression: whether or not the student answered question 13 correctly onto the total of other correct questions
+
+             Model Information             
+
+Data Set                   WORK.QUIZ       
+Response Variable          q13_y           
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+            Response Profile            
+    Probability modeled is q13_y='1'    
+
+Ordered Value  q13_y     Total Frequency
+-------------  --------  ---------------
+            1  0                       8
+            2  1                      12
+
+      Class Level Information       
+
+                    Design Variables
+Class     Value                     
+--------  --------  ----------------
+q13_y     0                        1
+          1                       -1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                28.920                    26.417
+SC                 29.916                    28.408
+-2 Log L           26.920                    22.417
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      4.5036         1      0.0338
+Score                 4.1699         1      0.0411
+Wald                  3.6016         1      0.0577
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1   -1.8820          1.2487           2.2714      0.1318
+q13_x             1    0.4512          0.2378           3.6016      0.0577
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+q13_x              1.570         0.985         2.502
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      70.8  Somers' D     0.542
+Percent Discordant      16.7  Gamma         0.619
+Percent Tied            12.5  Tau-a         0.274
+Pairs                     96  c             0.771
+
+Logistic Regression: whether or not the student answered question 22 correctly onto the total of other correct questions
+
+             Model Information             
+
+Data Set                   WORK.QUIZ       
+Response Variable          q22_y           
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+            Response Profile            
+    Probability modeled is q22_y='1'    
+
+Ordered Value  q22_y     Total Frequency
+-------------  --------  ---------------
+            1  0                       9
+            2  1                      11
+
+      Class Level Information       
+
+                    Design Variables
+Class     Value                     
+--------  --------  ----------------
+q22_y     0                        1
+          1                       -1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                29.526                    31.451
+SC                 30.521                    33.443
+-2 Log L           27.526                    27.451
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      0.0741         1      0.7854
+Score                 0.0741         1      0.7855
+Wald                  0.0739         1      0.7858
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1   -0.1240          1.2739           0.0095      0.9225
+q22_x             1    0.0571          0.2100           0.0739      0.7858
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+q22_x              1.059         0.702         1.598
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      48.5  Somers' D     0.081
+Percent Discordant      40.4  Gamma         0.091
+Percent Tied            11.1  Tau-a         0.042
+Pairs                     99  c             0.540
+
+Logistic Regression: whether or not the student answered question 41 correctly onto the total of other correct questions
+
+             Model Information             
+
+Data Set                   WORK.QUIZ       
+Response Variable          q41_y           
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+            Response Profile            
+    Probability modeled is q41_y='1'    
+
+Ordered Value  q41_y     Total Frequency
+-------------  --------  ---------------
+            1  0                      10
+            2  1                      10
+
+      Class Level Information       
+
+                    Design Variables
+Class     Value                     
+--------  --------  ----------------
+q41_y     0                        1
+          1                       -1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                29.726                    29.476
+SC                 30.722                    31.468
+-2 Log L           27.726                    25.476
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      2.2497         1      0.1336
+Score                 2.1477         1      0.1428
+Wald                  1.9482         1      0.1628
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1   -1.2240          0.9782           1.5658      0.2108
+q41_x             1    0.2954          0.2116           1.9482      0.1628
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+q41_x              1.344         0.887         2.034
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      72.0  Somers' D     0.450
+Percent Discordant      27.0  Gamma         0.455
+Percent Tied             1.0  Tau-a         0.237
+Pairs                    100  c             0.725
+

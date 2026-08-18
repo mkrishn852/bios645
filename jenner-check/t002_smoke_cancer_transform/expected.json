@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-18T13:15:00Z",
+  "_captured_run_id": "r_633b85013c28401ea84203df83ee0a12",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA work.smokecancer",
+    "NOTE: Wrote work.smokecancer (20 rows, 6 columns).",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC REG data=work.smokecancer",
+    "NOTE: DATA work.smokecancer2",
+    "NOTE: Wrote work.smokecancer2 (20 rows, 8 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

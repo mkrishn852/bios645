@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T13:20:00Z",
+  "_captured_run_id": "r_1bd198400629445ca1a7d855f8c44550",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA work.steroids",
+    "NOTE: Wrote work.steroids (30 rows, 2 columns).",
+    "NOTE: PROC MEANS",
+    "NOTE: DATA work.steroids2",
+    "NOTE: Wrote work.steroids2 (30 rows, 4 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
